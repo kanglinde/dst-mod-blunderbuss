@@ -1,0 +1,17 @@
+local lan = GetModConfigData("lan")
+
+STRINGS.NAMES.PREFAB = ""
+STRINGS.RECIPE_DESC.PREFAB = "" 
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.PREFAB = "" 
+
+if lan == "cn" then
+    STRINGS.NAMES.BLUNDERBUSS = "喇叭前膛枪"
+    STRINGS.RECIPE_DESC.BLUNDERBUSS = "声音很大很吵，但能完成任务。" 
+    STRINGS.CHARACTERS.GENERIC.DESCRIBE.BLUNDERBUSS = "很好，这个迟早派的上用场。" 
+    STRINGS.ACTIONS.LOADBLUNDERBUSS = "装填"
+else
+    STRINGS.NAMES.BLUNDERBUSS = "blunderbuss"
+    STRINGS.RECIPE_DESC.BLUNDERBUSS = "Loud and messy, but gets the job done."
+    STRINGS.CHARACTERS.GENERIC.DESCRIBE.BLUNDERBUSS = "Well, this will come in handy."
+    STRINGS.ACTIONS.LOADBLUNDERBUSS = "Load"
+end
